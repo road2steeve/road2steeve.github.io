@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senenne Van Stop · Aire pour vans</title>
+<meta name="description" content="Aire pour vans à Senenne (Ciney) : 2 emplacements privés, 7 € la nuit, 10 € avec électricité. Contact WhatsApp.">
+<style>
+  :root{
+    --bg:#f6f1e7; --card:#fffdf8; --ink:#1f2a24; --muted:#5d6b63;
+    --green:#2f5d46; --wa:#1fa855; --line:#e4dccb; --todo:#c2410c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:520px;margin:0 auto;padding:0 18px 120px}
+  header{background:var(--green);color:#fff;padding:36px 18px 30px;text-align:center}
+  header .badge{display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+       border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:4px 12px;margin-bottom:14px}
+  h1{margin:0;font-size:34px;line-height:1.1;letter-spacing:-.01em}
+  header p{margin:10px auto 0;max-width:340px;opacity:.9}
+  .lang{display:flex;justify-content:center;gap:6px;margin-top:18px}
+  .lang button{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45);
+       border-radius:8px;padding:5px 11px;font-weight:600;font-size:13px;cursor:pointer}
+  .lang button[aria-pressed="true"]{background:#fff;color:var(--green)}
+  .cta{display:flex;align-items:center;justify-content:center;gap:10px;margin:-24px auto 0;
+       background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:19px;
+       padding:18px 20px;border-radius:16px;box-shadow:0 8px 24px rgba(31,168,85,.35);position:relative}
+  .cta svg{width:26px;height:26px;flex:none}
+  .cta-note{text-align:center;color:var(--muted);font-size:14px;margin:10px 0 0}
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:18px}
+  h2{margin:0 0 12px;font-size:20px}
+  table{width:100%;border-collapse:collapse}
+  td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  td.price{text-align:right;font-weight:700;white-space:nowrap;padding-left:12px}
+  ul.svc{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  ul.svc li{background:var(--bg);border-radius:10px;padding:10px 12px;font-size:15px}
+  ul.rules{margin:0;padding-left:20px}
+  ul.rules li{margin:6px 0}
+  .todo{color:var(--todo);font-weight:600;background:#fff1e8;border:1px dashed var(--todo);
+       border-radius:6px;padding:1px 6px}
+  .map{display:inline-block;margin-top:12px;color:var(--green);font-weight:700;text-decoration:none;
+       border:2px solid var(--green);border-radius:12px;padding:10px 16px}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:28px}
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:12px 18px calc(12px + env(safe-area-inset-bottom));
+       background:linear-gradient(transparent,var(--bg) 35%)}
+  .sticky a{display:block;max-width:520px;margin:0 auto;text-align:center;background:var(--wa);color:#fff;
+       text-decoration:none;font-weight:700;font-size:17px;padding:15px;border-radius:14px}
+  [data-lang]{display:none} html[lang="fr"] [data-lang="fr"],html[lang="nl"] [data-lang="nl"],html[lang="en"] [data-lang="en"]{display:revert}
+</style>
+</head>
+<body>
+<header>
+  <div class="badge"><span data-lang="fr">Aire pour vans · Ciney</span><span data-lang="nl">Camperplaats · Ciney</span><span data-lang="en">Van stopover · Ciney</span></div>
+  <h1>Senenne Van Stop</h1>
+  <p data-lang="fr">Deux emplacements privés, au calme, à quelques minutes à pied de Spontin.</p>
+  <p data-lang="nl">Twee privé-plaatsen, in alle rust, op enkele minuten wandelen van Spontin.</p>
+  <p data-lang="en">Two private pitches in a quiet spot, a few minutes' walk from Spontin.</p>
+  <div class="lang" role="group" aria-label="Langue">
+    <button type="button" data-set="fr" aria-pressed="true">FR</button>
+    <button type="button" data-set="nl" aria-pressed="false">NL</button>
+    <button type="button" data-set="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="cta wa" href="https://wa.me/32472634310">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-11 10.9zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+    <span data-lang="fr">Me contacter sur WhatsApp</span>
+    <span data-lang="nl">Contact via WhatsApp</span>
+    <span data-lang="en">Contact me on WhatsApp</span>
+  </a>
+  <p class="cta-note">
+    <span data-lang="fr">Pour réserver, payer ou poser une question.</span>
+    <span data-lang="nl">Om te reserveren, te betalen of een vraag te stellen.</span>
+    <span data-lang="en">To book, pay or ask a question.</span>
+  </p>
+
+  <section>
+    <h2><span data-lang="fr">Tarifs</span><span data-lang="nl">Prijzen</span><span data-lang="en">Prices</span></h2>
+    <table>
+      <tr><td><span data-lang="fr">Nuit</span><span data-lang="nl">Nacht</span><span data-lang="en">Night</span></td><td class="price">7 €</td></tr>
+      <tr><td><span data-lang="fr">Nuit avec électricité</span><span data-lang="nl">Nacht met elektriciteit</span><span data-lang="en">Night with electricity</span></td><td class="price">10 €</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2><span data-lang="fr">L'endroit</span><span data-lang="nl">De plek</span><span data-lang="en">The place</span></h2>
+    <ul class="svc">
+      <li>🅿️ <span data-lang="fr">2 emplacements privés</span><span data-lang="nl">2 privé-plaatsen</span><span data-lang="en">2 private pitches</span></li>
+      <li>⚡ <span data-lang="fr">Électricité</span><span data-lang="nl">Elektriciteit</span><span data-lang="en">Electricity</span></li>
+      <li>🪑 <span data-lang="fr">Terrasse en béton</span><span data-lang="nl">Betonnen terras</span><span data-lang="en">Concrete terrace</span></li>
+      <li>🌿 <span data-lang="fr">2 coins de pelouse</span><span data-lang="nl">2 grasperken</span><span data-lang="en">2 lawn areas</span></li>
+      <li>🌙 <span data-lang="fr">Petite route très calme</span><span data-lang="nl">Heel rustig weggetje</span><span data-lang="en">Very quiet lane</span></li>
+      <li>📅 <span data-lang="fr">Ouvert toute l'année</span><span data-lang="nl">Het hele jaar open</span><span data-lang="en">Open all year</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span data-lang="fr">Autour</span><span data-lang="nl">In de buurt</span><span data-lang="en">Nearby</span></h2>
+    <ul class="rules">
+      <li><span data-lang="fr">Randonnées en forêt au départ des emplacements</span><span data-lang="nl">Boswandelingen vanaf de plaatsen</span><span data-lang="en">Forest walks straight from the pitches</span></li>
+      <li><span data-lang="fr">Le Centre géographique de la Wallonie</span><span data-lang="nl">Het geografisch middelpunt van Wallonië</span><span data-lang="en">The geographical centre of Wallonia</span></li>
+      <li><span data-lang="fr">Spontin à pied : boulangerie, restaurants</span><span data-lang="nl">Spontin te voet: bakker, restaurants</span><span data-lang="en">Spontin on foot: bakery, restaurants</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span data-lang="fr">Où nous trouver</span><span data-lang="nl">Waar vind je ons</span><span data-lang="en">Where to find us</span></h2>
+    <p style="margin:0">Senenne, 5590 Ciney<br><span style="color:var(--muted);font-size:14px">GPS : 50.3185, 5.0265</span></p>
+    <a class="map" href="https://www.google.com/maps/dir/?api=1&amp;destination=50.3185,5.0265" target="_blank" rel="noopener">
+      <span data-lang="fr">Itinéraire Google Maps</span><span data-lang="nl">Route in Google Maps</span><span data-lang="en">Directions in Google Maps</span>
+    </a>
+  </section>
+
+  <footer>Senenne Van Stop · WhatsApp +32 472 63 43 10</footer>
+</div>
+
+<div class="sticky"><a class="wa" href="https://wa.me/32472634310">WhatsApp</a></div>
+
+<script>
+  var PHONE = "32472634310";
+  var MSG = {
+    fr: "Bonjour ! Je suis à Senenne Van Stop (ou j'aimerais venir). Nombre de nuits : … Avec électricité : oui / non",
+    nl: "Hallo! Ik ben bij Senenne Van Stop (of wil graag komen). Aantal nachten: … Met elektriciteit: ja / nee",
+    en: "Hello! I'm at Senenne Van Stop (or would like to come). Nights: … With electricity: yes / no"
+  };
+  function setLang(l){
+    document.documentElement.lang = l;
+    document.querySelectorAll(".lang button").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.set === l); });
+    var url = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(MSG[l]);
+    document.querySelectorAll("a.wa").forEach(function(a){ a.href = url; });
+  }
+  document.querySelectorAll(".lang button").forEach(function(b){ b.onclick = function(){ setLang(b.dataset.set); }; });
+  var nav = (navigator.language || "fr").slice(0,2);
+  setLang(MSG[nav] ? nav : "fr");
+</script>
+</body>
+</html>
